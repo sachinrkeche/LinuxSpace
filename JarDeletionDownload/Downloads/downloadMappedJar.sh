@@ -110,5 +110,11 @@ else
   done < "$MAPPING_FILE"
 fi
 
+TARGET_BASE=$(awk '{print $2}' "$MAPPING_FILE" | head -1)
+log_action ="Target base:$TARGET_BASE"
+sudo chown -R svc_automate:svc_bamboogroup "$TARGET_BASE"
+sudo chmod -R 775 "$TARGET_BASE"
+log_action "🔧 Permissions applied under: $TARGET_BASE"
+
 log_action "🎯 All downloads complete. Log saved at: $LOG_FILE"
 
