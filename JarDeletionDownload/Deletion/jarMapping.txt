@@ -1,2 +1,2 @@
-jboss-client.jar /workspaces/LinuxSpace/JarDeletionDownload/Deletion/Jar
+jboss-client.jar /workspaces/LinuxSpace/JarDeletionDownload/Deletion
 log4j-1.2.16.jar /workspaces/LinuxSpace/JarDeletionDownload/Deletion

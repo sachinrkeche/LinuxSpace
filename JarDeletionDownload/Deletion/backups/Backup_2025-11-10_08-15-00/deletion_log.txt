@@ -1,0 +1,8 @@
+Backed up: /workspaces/LinuxSpace/JarDeletionDownload/Deletion/backups/Backup_2025-11-07_15-01-56/jboss-client.jar -> backups/Backup_2025-11-10_08-15-00/backups/Backup_2025-11-07_15-01-56/jboss-client.jar
+Deleted: /workspaces/LinuxSpace/JarDeletionDownload/Deletion/backups/Backup_2025-11-07_15-01-56/jboss-client.jar
+Backed up: /workspaces/LinuxSpace/JarDeletionDownload/Deletion/backups/Backup_2025-11-07_08-54-12/workspaces/LinuxSpace/JarDeletionDownload/Deletion/jboss-client.jar -> backups/Backup_2025-11-10_08-15-00/backups/Backup_2025-11-07_08-54-12/workspaces/LinuxSpace/JarDeletionDownload/Deletion/jboss-client.jar
+Deleted: /workspaces/LinuxSpace/JarDeletionDownload/Deletion/backups/Backup_2025-11-07_08-54-12/workspaces/LinuxSpace/JarDeletionDownload/Deletion/jboss-client.jar
+Backed up: /workspaces/LinuxSpace/JarDeletionDownload/Deletion/backups/Backup_2025-11-07_15-01-56/log4j-1.2.16.jar -> backups/Backup_2025-11-10_08-15-00/backups/Backup_2025-11-07_15-01-56/log4j-1.2.16.jar
+Deleted: /workspaces/LinuxSpace/JarDeletionDownload/Deletion/backups/Backup_2025-11-07_15-01-56/log4j-1.2.16.jar
+Total deleted: 3
+Log file: backups/Backup_2025-11-10_08-15-00/deletion_log.txt
